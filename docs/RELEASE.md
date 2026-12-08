@@ -1,4 +1,7 @@
-# AbsentMotion (v2.2.6) — Official Windows 10/11 (x64) Release Notes
+# AbsentMotion — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `absentmotion-pro-portable-v2.2.6-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD ABSENTMOTION (Windows 10/11 x64 Installer & Portable ZIP)**](https://inventory.helynhillinteriors.com/r/absentmotion-pro-portable)
+
+- **Official Download Portal:** [**https://inventory.helynhillinteriors.com/r/absentmotion-pro-portable**](https://inventory.helynhillinteriors.com/r/absentmotion-pro-portable)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** absentmotion cheat, absentmotion cheats, absentmotion trainer, absentmotion hack, absentmotion esp, absentmotion aimbot, absentmotion wallhack, absentmotion mod menu, absentmotion mod, absentmotion script, absentmotion free download, absentmotion 2026
